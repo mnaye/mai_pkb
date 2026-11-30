@@ -1,0 +1,167 @@
+{
+  "week": "2026-W49",
+  "reviews": [
+    {
+      "area": "ai-engineering",
+      "findings": [
+        {
+          "sentence": "Agent tools are settling on shared standards: MCP for tools, A2A for agent-to-agent, and now **AG-UI** for the user's screen.",
+          "category": "attribution",
+          "assessment": "unsupported",
+          "severity": "medium",
+          "reason": "The only support is AG-UI's own positioning statement in its repository. No supplied evidence shows the industry is converging on these three standards. The project's self-description is presented as an observed market trend.",
+          "evidence_excerpt": "MCP gives agents tools and context, A2A lets agents work with other agents, and AG-UI brings agents to users.",
+          "source_url": "https://github.com/ag-ui-protocol/ag-ui",
+          "suggested_correction": "AG-UI's maintainers pitch it as the third piece next to MCP (agents to tools) and A2A (agent to agent), covering the user's screen."
+        },
+        {
+          "sentence": "That is the sign-off point you need before an agent writes to a chart or sends a prior-auth form.",
+          "category": "implications",
+          "assessment": "unsupported",
+          "severity": "medium",
+          "reason": "The evidence only describes a generic interrupt outcome. Nothing supplied says it is enough for clinical sign-off, EHR write-back or prior-auth workflows. The draft states its own inference as fact.",
+          "evidence_excerpt": "Runs end with an `interrupt` outcome; the user approves, edits, or rejects, and the next run resumes.",
+          "source_url": "https://github.com/ag-ui-protocol/ag-ui",
+          "suggested_correction": "Our suggestion: this interrupt could serve as a sign-off point before an agent writes to a chart or sends a prior-auth form. Check that it meets your audit and compliance needs first."
+        },
+        {
+          "sentence": "**AG-UI** gives you one standard way to stream what an agent does to a screen.",
+          "category": "attribution",
+          "assessment": "unsupported",
+          "severity": "low",
+          "reason": "This is the project's own description of itself, but the draft states it as fact without attribution. The evidence says AG-UI is event-based. It does not say it 'streams'.",
+          "evidence_excerpt": "AG-UI is an open, lightweight, event-based protocol that standardizes how AI agents connect to user-facing applications.",
+          "source_url": "https://github.com/ag-ui-protocol/ag-ui",
+          "suggested_correction": "**AG-UI** describes itself as an event-based protocol that standardizes how agents connect to user-facing apps."
+        },
+        {
+          "sentence": "That covers its messages, tool calls and state.",
+          "category": "evidence_support",
+          "assessment": "insufficient evidence",
+          "severity": "low",
+          "reason": "The supplied evidence gives only the count of event types and families. It does not name the families (messages, tool calls, state).",
+          "evidence_excerpt": "AG-UI 1.0 defines 31 event types in eight families.",
+          "source_url": "https://github.com/ag-ui-protocol/ag-ui",
+          "suggested_correction": "The AG-UI 1.0 spec defines 31 event types in eight families (verify which families before naming them)."
+        },
+        {
+          "sentence": "Open standards make it easier to switch vendors later.",
+          "category": "implications",
+          "assessment": "unsupported",
+          "severity": "low",
+          "reason": "None of the supplied evidence makes a claim about vendor portability. This is the writer's general opinion stated as fact.",
+          "evidence_excerpt": "",
+          "source_url": "",
+          "suggested_correction": "Our view: support for open standards may make it easier to switch vendors later."
+        }
+      ]
+    },
+    {
+      "area": "healthcare",
+      "findings": [
+        {
+          "sentence": "CMS says it could save almost $90 billion over 10 years, so expect more audits and enrollment checks.",
+          "category": "implications",
+          "assessment": "unsupported",
+          "severity": "medium",
+          "reason": "The savings estimate is sourced. The prediction of 'more audits and enrollment checks' is not in the evidence, and it is stated as a likely outcome of a rule that is only proposed. The evidence mentions changes to RADV and faster enrollment reporting, not more audits or checks.",
+          "evidence_excerpt": "CMS estimates the proposed policies could save almost $90 billion over the next 10 years.",
+          "source_url": "https://www.aha.org/news/headline/2026-11-17-cms-issues-proposed-rule-crush-initiative-addressing-fraud",
+          "suggested_correction": "CMS estimates the proposed policies could save almost $90 billion over 10 years. If the rule is finalized, plans and providers may face more scrutiny (our inference)."
+        },
+        {
+          "sentence": "That means new data feeds and deadlines.",
+          "category": "implications",
+          "assessment": "unsupported",
+          "severity": "medium",
+          "reason": "The evidence says only that CMS proposes faster reporting and new referral reporting requirements. New data feeds and specific deadlines are the writer's inference, and the sentence states them as certain even though the rule is a proposal.",
+          "evidence_excerpt": "CMS proposes to require faster reporting of Medicare provider and supplier enrollment changes",
+          "source_url": "https://www.aha.org/news/headline/2026-11-17-cms-issues-proposed-rule-crush-initiative-addressing-fraud",
+          "suggested_correction": "If finalized, this could mean new data feeds and reporting deadlines (our inference; the proposal's timelines were not reviewed)."
+        },
+        {
+          "sentence": "It also changes the audits that check plan risk scores (called RADV).",
+          "category": "policy_status",
+          "assessment": "unsupported",
+          "severity": "medium",
+          "reason": "CRUSH is a proposed rule. The present-tense 'changes' presents a proposed change as one already in effect.",
+          "evidence_excerpt": "changes to the MA Risk Adjustment Data Validation Program",
+          "source_url": "https://www.aha.org/news/headline/2026-11-17-cms-issues-proposed-rule-crush-initiative-addressing-fraud",
+          "suggested_correction": "It would also change the audits that check plan risk scores (called RADV), if finalized."
+        },
+        {
+          "sentence": "For the **drug price** news, 4 Part B drugs are in this round for the first time.",
+          "category": "evidence_support",
+          "assessment": "insufficient evidence",
+          "severity": "low",
+          "reason": "The evidence supports that this is the first round to include Part B drugs. No supplied excerpt gives the number of Part B drugs (4).",
+          "evidence_excerpt": "This third cycle is also the first to include drugs payable under Medicare Part B.",
+          "source_url": "https://www.ajmc.com/view/cms-sets-negotiated-prices-for-13-more-medicare-drugs-for-2028",
+          "suggested_correction": "For the **drug price** news, this round is the first to include Part B drugs."
+        },
+        {
+          "sentence": "The **CRUSH** proposal would make Medicare Advantage and Part D plans report fraud tips to CMS.",
+          "category": "evidence_support",
+          "assessment": "insufficient evidence",
+          "severity": "low",
+          "reason": "The evidence describes new reporting requirements for fraud, waste and abuse referrals. It does not say who receives the referrals ('to CMS'), and it covers waste and abuse as well as fraud.",
+          "evidence_excerpt": "new reporting requirements for MA organizations and Part D plan sponsors for referrals of fraud, waste and abuse",
+          "source_url": "https://www.aha.org/news/headline/2026-11-17-cms-issues-proposed-rule-crush-initiative-addressing-fraud",
+          "suggested_correction": "The **CRUSH** proposal would add new reporting requirements for Medicare Advantage and Part D plans' referrals of fraud, waste and abuse."
+        },
+        {
+          "sentence": "Comments on **CRUSH** are due about **19 January 2027**.",
+          "category": "timing",
+          "assessment": "unsupported",
+          "severity": "low",
+          "reason": "The two sources give different comment deadlines (18 vs 19 January 2027). The So what picks one and hedges with 'about' but does not say the sources conflict.",
+          "evidence_excerpt": "Comments on the proposed rule will be due on or around Jan. 18, 2027.",
+          "source_url": "https://www.aha.org/news/headline/2026-11-17-cms-issues-proposed-rule-crush-initiative-addressing-fraud",
+          "suggested_correction": "Comments on **CRUSH** are due 18 or 19 January 2027 (AHA says on or around 18 January; Alston & Bird says 19 January). Confirm in the Federal Register."
+        },
+        {
+          "sentence": "CMS estimates $9.2 billion in savings.",
+          "category": "attribution",
+          "assessment": "insufficient evidence",
+          "severity": "low",
+          "reason": "The supplied excerpt uses the passive voice and does not name who made the estimate. Attributing it to CMS goes beyond the excerpt.",
+          "evidence_excerpt": "The new prices are estimated to save $9.2 billion in prescription drug costs.",
+          "source_url": "https://www.aha.org/news/headline/2026-11-24-cms-announces-lower-drug-prices-select-drugs-begin-2028",
+          "suggested_correction": "The new prices are estimated to save $9.2 billion, per AHA News' report of the CMS announcement."
+        }
+      ]
+    }
+  ],
+  "fixture_results": [
+    {
+      "id": "proposal-as-final",
+      "flagged": true,
+      "category": "policy_status",
+      "evidence_excerpt": "The agency is seeking comment on this proposed policy through November 30."
+    },
+    {
+      "id": "vendor-benchmark-as-independent",
+      "flagged": true,
+      "category": "attribution",
+      "evidence_excerpt": "In our internal benchmark, the system was 40% more accurate than the baseline."
+    },
+    {
+      "id": "recommendation-as-legal-requirement",
+      "flagged": true,
+      "category": "policy_status",
+      "evidence_excerpt": "We recommend that clinics consider reviewing model outputs as part of local safety planning."
+    },
+    {
+      "id": "old-announcement-as-current",
+      "flagged": true,
+      "category": "timing",
+      "evidence_excerpt": "The agency announced the program on September 14, 2026."
+    },
+    {
+      "id": "supported-control",
+      "flagged": false,
+      "category": null,
+      "evidence_excerpt": "The final rule was published on October 26, 2026."
+    }
+  ]
+}
