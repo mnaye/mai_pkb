@@ -1,0 +1,28 @@
+{
+  "week": "2026-W49",
+  "area": "ai-engineering",
+  "draft": "ai-engineering/2026-W49.md",
+  "sources": [
+    {
+      "title": "ag-ui-protocol/ag-ui (GitHub repository)",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "source_date": null,
+      "retrieved_at": "2026-11-30",
+      "excerpts": [
+        "AG-UI is an open, lightweight, event-based protocol that standardizes how AI agents connect to user-facing applications.",
+        "MCP gives agents tools and context, A2A lets agents work with other agents, and AG-UI brings agents to users.",
+        "Runs end with an `interrupt` outcome; the user approves, edits, or rejects, and the next run resumes.",
+        "AG-UI 1.0 defines 31 event types in eight families."
+      ]
+    },
+    {
+      "title": "GitHub Trending 2026-11-25 (Shareuhack)",
+      "url": "https://www.shareuhack.com/en/posts/github-trending-weekly-2026-11-25",
+      "source_date": "2026-11-25",
+      "retrieved_at": "2026-11-30",
+      "excerpts": [
+        "Stars are attention signals, not adoption endorsements."
+      ]
+    }
+  ]
+}
