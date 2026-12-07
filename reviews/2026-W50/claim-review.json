@@ -1,0 +1,337 @@
+{
+  "week": "2026-W50",
+  "reviews": [
+    {
+      "area": "ai-engineering",
+      "findings": [
+        {
+          "sentence": "**MedGemma 2** can write SQL and FHIR queries (FHIR is the standard format many health records use) against patient records.",
+          "category": "evidence_support",
+          "assessment": "insufficient evidence",
+          "severity": "low",
+          "reason": "The supplied excerpt is truncated after 'SQL and'; FHIR and 'against patient records' do not appear in the evidence. It is also stated as fact, but it is a capability Google claims.",
+          "evidence_excerpt": "MedGemma 2 can generate SQL and",
+          "source_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+          "suggested_correction": "Google says **MedGemma 2** can generate SQL queries (and, per the post, FHIR queries) over health record data."
+        },
+        {
+          "sentence": "It can also write Python to run clinical scores.",
+          "category": "evidence_support",
+          "assessment": "insufficient evidence",
+          "severity": "low",
+          "reason": "The evidence says it can write Python that developers run in a sandbox and validate. The supplied excerpts do not mention clinical scores or calculations.",
+          "evidence_excerpt": "MedGemma 2 can write Python code that developers can run in a sandbox and validate before deployment.",
+          "source_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+          "suggested_correction": "Google says it can also write Python code that developers run in a sandbox and validate before deployment."
+        },
+        {
+          "sentence": "Google's benchmark gains are Google's own numbers, so measure on your data.",
+          "category": "evidence_support",
+          "assessment": "insufficient evidence",
+          "severity": "low",
+          "reason": "The attribution is appropriately cautious, but no supplied excerpt contains any benchmark result. The evidence does not establish that benchmark gains were reported.",
+          "evidence_excerpt": "",
+          "source_url": "",
+          "suggested_correction": "Any benchmark gains Google reports are its own numbers, not independent results, so measure on your data."
+        },
+        {
+          "sentence": "The small **E4B** size runs on one 24 GB GPU, and a 4-bit build runs on phones.",
+          "category": "attribution",
+          "assessment": "unsupported",
+          "severity": "low",
+          "reason": "This vendor hardware claim is presented as fact without attribution. The excerpts do not tie the 24 GB figure to the E4B size. The 4-bit excerpt says it 'runs faster with lower compute overhead on mobile devices', not that a 4-bit build is what makes it run on phones.",
+          "evidence_excerpt": "runs on a single 24 GB GPU",
+          "source_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+          "suggested_correction": "Google says the small **E4B** size runs on a single 24 GB GPU and that a 4-bit version runs with lower compute overhead on mobile devices."
+        },
+        {
+          "sentence": "That means you can test it on your own hardware, so patient data (the law calls it PHI) never leaves your network.",
+          "category": "implications",
+          "assessment": "unsupported",
+          "severity": "medium",
+          "reason": "The draft adds a privacy and compliance guarantee that is not in the evidence. Running on local hardware does not by itself ensure PHI 'never leaves your network'. That depends on deployment, logging and integrations, and the source says nothing about PHI.",
+          "evidence_excerpt": "runs on a single 24 GB GPU",
+          "source_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+          "suggested_correction": "Suggestion: because it can run on a single GPU, you could test it on your own hardware, which may help keep patient data (PHI) inside your network if the deployment is set up for that."
+        },
+        {
+          "sentence": "Google says to run the Python it writes in a sandbox (a locked-down space) and check it before use.",
+          "category": "attribution",
+          "assessment": "unsupported",
+          "severity": "low",
+          "reason": "The source describes what developers 'can' do. Turning that into an instruction from Google ('Google says to') attributes a directive the evidence does not contain.",
+          "evidence_excerpt": "MedGemma 2 can write Python code that developers can run in a sandbox and validate before deployment.",
+          "source_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+          "suggested_correction": "Google describes running the Python it writes in a sandbox (a locked-down space) and validating it before deployment; we recommend doing so."
+        },
+        {
+          "sentence": "This is a free, open model for building tools that look up records and cite guidelines.",
+          "category": "evidence_support",
+          "assessment": "insufficient evidence",
+          "severity": "low",
+          "reason": "No excerpt says the model is free, and use is governed by terms of use and a prohibited-use policy. 'Cite guidelines' goes beyond the excerpt, which mentions only 'grounding capabilities'.",
+          "evidence_excerpt": "Please refer to terms of use and prohibited use policy for more details.",
+          "source_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+          "suggested_correction": "This is an open model, governed by Google's terms of use, that Google says has medical tool calling and grounding capabilities."
+        },
+        {
+          "sentence": "Analysts and quality staff spend hours writing one-off queries to answer simple chart questions.",
+          "category": "implications",
+          "assessment": "unsupported",
+          "severity": "low",
+          "reason": "This is a factual claim about analyst workload with no supporting evidence.",
+          "evidence_excerpt": "",
+          "source_url": "",
+          "suggested_correction": "In many teams, analysts may write one-off queries to answer simple chart questions (our observation, not sourced)."
+        },
+        {
+          "sentence": "Sending that data to a cloud model is often not allowed.",
+          "category": "implications",
+          "assessment": "unsupported",
+          "severity": "low",
+          "reason": "This is a factual claim about data-sharing restrictions with no supporting evidence.",
+          "evidence_excerpt": "",
+          "source_url": "",
+          "suggested_correction": "Local policies may restrict sending that data to a cloud model (unsourced; check your organization's rules)."
+        },
+        {
+          "sentence": "**MedGemma 2**'s E4B size runs on one 24 GB GPU and writes SQL and FHIR queries.",
+          "category": "evidence_support",
+          "assessment": "insufficient evidence",
+          "severity": "low",
+          "reason": "The excerpts do not link the 24 GB figure to E4B and do not mention FHIR. These are Google's claims, stated here as fact.",
+          "evidence_excerpt": "runs on a single 24 GB GPU",
+          "source_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+          "suggested_correction": "Google says a **MedGemma 2** size runs on a single 24 GB GPU and can generate SQL queries."
+        }
+      ]
+    },
+    {
+      "area": "healthcare",
+      "findings": [
+        {
+          "sentence": "The **CY 2028 MA proposal** would test a new way to score how sick members are (risk adjustment).",
+          "category": "evidence_support",
+          "assessment": "insufficient evidence",
+          "severity": "low",
+          "reason": "The supplied excerpts list data sources but never mention risk adjustment or a new risk model.",
+          "evidence_excerpt": "Original Medicare claims, MA encounter and enrollment data",
+          "source_url": "https://www.hklaw.com/en/insights/publications/2026/11/cms-proposes-sweeping-medicare-advantage",
+          "suggested_correction": "Per Holland & Knight's summary, the **CY 2028 MA proposal** would use Original Medicare claims and MA encounter and enrollment data (verify the risk-adjustment details against the rule text)."
+        },
+        {
+          "sentence": "The plan also cuts Star Ratings to 15 measures, mostly outcomes and patient experience.",
+          "category": "policy_status",
+          "assessment": "unsupported",
+          "severity": "medium",
+          "reason": "This is a proposed rule with comments still open, but 'cuts' presents the change as already adopted.",
+          "evidence_excerpt": "leaving 15 that focus primarily on clinical outcomes and patient experience",
+          "source_url": "https://www.hklaw.com/en/insights/publications/2026/11/cms-proposes-sweeping-medicare-advantage",
+          "suggested_correction": "The proposal would also cut Star Ratings to 15 measures, mostly outcomes and patient experience, if finalized."
+        },
+        {
+          "sentence": "For the **DEA rule**, pharmacies must report monthly on some controlled drugs to DEA from 2028.",
+          "category": "evidence_support",
+          "assessment": "insufficient evidence",
+          "severity": "medium",
+          "reason": "No supplied excerpt mentions monthly pharmacy reporting or a 2028 start.",
+          "evidence_excerpt": "The Final Rule is effective January 1, 2027, with several key compliance obligations phased in between 2027 and 2032.",
+          "source_url": "https://www.faegredrinker.com/en/insights/publications/2026/12/drug-enforcement-administration-issues-long-awaited-final-rule-on-special-registrations-for-telemedicine-prescribing-of-controlled-substances",
+          "suggested_correction": "The **DEA rule** phases in some compliance obligations between 2027 and 2032; check the rule text for any pharmacy reporting duties and their dates."
+        },
+        {
+          "sentence": "That makes a new data set about telehealth prescribing.",
+          "category": "implications",
+          "assessment": "unsupported",
+          "severity": "low",
+          "reason": "This implication is not in the evidence. Even if pharmacies report to DEA, nothing supplied shows the data would be available to data scientists.",
+          "evidence_excerpt": "",
+          "source_url": "",
+          "suggested_correction": "Remove, or rephrase as speculation: 'If such reporting is confirmed, DEA could hold new data on telehealth prescribing; whether it is shared is unknown.'"
+        },
+        {
+          "sentence": "The **DEA rule** turns telehealth prescribing into a checklist your systems must enforce from 1 January 2027.",
+          "category": "timing",
+          "assessment": "unsupported",
+          "severity": "medium",
+          "reason": "The rule is effective 1 January 2027, but its obligations phase in through 2032, and the evidence describes a transition in which practitioners may continue prescribing by real-time audio-video. The rule binds registrants, not 'your systems'; the systems mandate is an added implication.",
+          "evidence_excerpt": "The Final Rule is effective January 1, 2027, with several key compliance obligations phased in between 2027 and 2032.",
+          "source_url": "https://www.faegredrinker.com/en/insights/publications/2026/12/drug-enforcement-administration-issues-long-awaited-final-rule-on-special-registrations-for-telemedicine-prescribing-of-controlled-substances",
+          "suggested_correction": "The **DEA rule** takes effect 1 January 2027, with obligations phased in through 2032 and a transition period; suggestion: plan your systems to support those requirements."
+        },
+        {
+          "sentence": "That means e-prescribing, a check of 12 months of state drug-monitoring data (PDMP), a live video visit, an ID check, and a visit record.",
+          "category": "evidence_support",
+          "assessment": "insufficient evidence",
+          "severity": "medium",
+          "reason": "Only the 12-month data check is supported. E-prescribing, the ID check, the visit record and a 1 January 2027 start for all of them are not in the supplied excerpts.",
+          "evidence_excerpt": "Check the prior 12 months of data in the patient's state, the prescriber's state",
+          "source_url": "https://www.faegredrinker.com/en/insights/publications/2026/12/drug-enforcement-administration-issues-long-awaited-final-rule-on-special-registrations-for-telemedicine-prescribing-of-controlled-substances",
+          "suggested_correction": "Requirements include checking the prior 12 months of data in the patient's and prescriber's states; confirm the other requirements and their dates in the rule text."
+        },
+        {
+          "sentence": "Photo storage and a new prescription number format follow in 2028.",
+          "category": "timing",
+          "assessment": "insufficient evidence",
+          "severity": "low",
+          "reason": "No supplied excerpt mentions photo storage, a prescription number format, or a 2028 date.",
+          "evidence_excerpt": "",
+          "source_url": "",
+          "suggested_correction": "Other obligations phase in between 2027 and 2032; confirm the specifics in the rule text."
+        },
+        {
+          "sentence": "For the **MA proposal**, plans must require use of the Prior Authorization API (an electronic link for approvals) in provider contracts from 2028.",
+          "category": "policy_status",
+          "assessment": "unsupported",
+          "severity": "medium",
+          "reason": "'Must' presents a proposed requirement as binding. The excerpt also does not give a 2028 start or mention provider contracts.",
+          "evidence_excerpt": "requiring use of the Prior Authorization API for applicable services",
+          "source_url": "https://www.hklaw.com/en/insights/publications/2026/11/cms-proposes-sweeping-medicare-advantage",
+          "suggested_correction": "The **MA proposal** would, if finalized, require use of the Prior Authorization API (an electronic link for approvals) for applicable services."
+        },
+        {
+          "sentence": "File special registrations by 15 August 2027 to keep prescribing while DEA reviews them.",
+          "category": "timing",
+          "assessment": "insufficient evidence",
+          "severity": "medium",
+          "reason": "The 15 August 2027 filing deadline and the interim authority are not in any supplied excerpt.",
+          "evidence_excerpt": "",
+          "source_url": "",
+          "suggested_correction": "Check the rule text for the application deadline that preserves prescribing authority during the transition."
+        },
+        {
+          "sentence": "Budget $888 per registration plus $55 per state, every three years.",
+          "category": "evidence_support",
+          "assessment": "insufficient evidence",
+          "severity": "medium",
+          "reason": "No supplied excerpt gives fees or a three-year validity period.",
+          "evidence_excerpt": "",
+          "source_url": "",
+          "suggested_correction": "Budget for registration fees; confirm the amounts and renewal period in the rule text."
+        },
+        {
+          "sentence": "Psychiatry, pediatrics, neurology and four other specialties can prescribe schedule II drugs (like stimulants).",
+          "category": "evidence_support",
+          "assessment": "insufficient evidence",
+          "severity": "medium",
+          "reason": "No supplied excerpt names specialties or limits schedule II prescribing to them.",
+          "evidence_excerpt": "",
+          "source_url": "",
+          "suggested_correction": "Per law-firm summaries, schedule II telemedicine prescribing may be limited to certain specialties; confirm in the rule text."
+        },
+        {
+          "sentence": "Other specialties cannot.",
+          "category": "timing",
+          "assessment": "unsupported",
+          "severity": "high",
+          "reason": "This conflicts with the evidence. During the transition, any DEA-registered practitioner may keep prescribing schedule II–V by real-time audio-video. The unqualified ban is not supported.",
+          "evidence_excerpt": "any DEA-registered practitioner may continue prescribing schedule II–V substances by real-time audio-video",
+          "source_url": "https://www.faegredrinker.com/en/insights/publications/2026/12/drug-enforcement-administration-issues-long-awaited-final-rule-on-special-registrations-for-telemedicine-prescribing-of-controlled-substances",
+          "suggested_correction": "During the transition, any DEA-registered practitioner may continue prescribing schedule II–V by real-time audio-video; any later specialty limits should be confirmed in the rule text."
+        },
+        {
+          "sentence": "CMS puts Star Ratings cuts at about $107 billion over 10 years.",
+          "category": "evidence_support",
+          "assessment": "unsupported",
+          "severity": "medium",
+          "reason": "The excerpt gives about $107 billion over a decade but does not tie it to the Star Ratings cuts. The draft's own Items describe it as total Medicare Trust Fund savings for the proposed rule. The excerpt also does not show who made the estimate.",
+          "evidence_excerpt": "approximately $107 billion over a decade",
+          "source_url": "https://www.hklaw.com/en/insights/publications/2026/11/cms-proposes-sweeping-medicare-advantage",
+          "suggested_correction": "Holland & Knight reports the proposed rule would save approximately $107 billion over a decade."
+        },
+        {
+          "sentence": "Clinics that prescribe controlled drugs by video have relied on temporary rules for six years.",
+          "category": "timing",
+          "assessment": "insufficient evidence",
+          "severity": "low",
+          "reason": "The evidence mentions four temporary extensions through 31 December 2026 but gives no start date, so 'six years' is not supported.",
+          "evidence_excerpt": "Four temporary rules extended the flexibilities, the latest through December 31, 2026.",
+          "source_url": "https://www.faegredrinker.com/en/insights/publications/2026/12/drug-enforcement-administration-issues-long-awaited-final-rule-on-special-registrations-for-telemedicine-prescribing-of-controlled-substances",
+          "suggested_correction": "Clinics that prescribe controlled drugs by video have relied on temporary flexibilities, extended four times, most recently through 31 December 2026."
+        },
+        {
+          "sentence": "Many don't know which clinicians and states need a new registration.",
+          "category": "implications",
+          "assessment": "unsupported",
+          "severity": "low",
+          "reason": "This claim about clinic awareness has no supporting evidence.",
+          "evidence_excerpt": "",
+          "source_url": "",
+          "suggested_correction": "Clinics may need to work out which clinicians and states need a new registration (our suggestion, not sourced)."
+        },
+        {
+          "sentence": "The **DEA final rule** starts 1 January 2027, and only applications filed by 15 August 2027 keep interim authority.",
+          "category": "timing",
+          "assessment": "insufficient evidence",
+          "severity": "medium",
+          "reason": "The 1 January 2027 effective date is supported. The 15 August 2027 deadline and interim authority are not in any supplied excerpt.",
+          "evidence_excerpt": "The Final Rule is effective January 1, 2027, with several key compliance obligations phased in between 2027 and 2032.",
+          "source_url": "https://www.faegredrinker.com/en/insights/publications/2026/12/drug-enforcement-administration-issues-long-awaited-final-rule-on-special-registrations-for-telemedicine-prescribing-of-controlled-substances",
+          "suggested_correction": "The **DEA final rule** takes effect 1 January 2027; confirm the application deadline for interim authority in the rule text."
+        },
+        {
+          "sentence": "Success is a list of who must register, at what cost, and which schedule II prescribers fall outside the seven allowed specialties.",
+          "category": "evidence_support",
+          "assessment": "insufficient evidence",
+          "severity": "low",
+          "reason": "The 'seven allowed specialties' presupposes a specialty limit that no supplied excerpt mentions.",
+          "evidence_excerpt": "",
+          "source_url": "",
+          "suggested_correction": "Success is a list of who must register, at what cost, and which schedule II prescribers may face specialty limits under the rule text."
+        },
+        {
+          "sentence": "A plan's revenue depends on risk scores, and a new model could shift them without warning.",
+          "category": "implications",
+          "assessment": "unsupported",
+          "severity": "low",
+          "reason": "The revenue claim is not in the evidence. 'Without warning' conflicts with a proposal that has a public comment period and a proposed 2029 start.",
+          "evidence_excerpt": "Comments are due January 19, 2027.",
+          "source_url": "https://www.hklaw.com/en/insights/publications/2026/11/cms-proposes-sweeping-medicare-advantage",
+          "suggested_correction": "A change in risk methodology could shift plan payments; the proposal is open for comment until 19 January 2027 and would start no earlier than 2029."
+        },
+        {
+          "sentence": "The **CY 2028 MA proposal** would test a new risk model in 12 states from 2029.",
+          "category": "evidence_support",
+          "assessment": "insufficient evidence",
+          "severity": "low",
+          "reason": "The 12 states/regions and the 2029 start are supported, but no supplied excerpt mentions a new risk model. The evidence also says 'states/regions', not just states.",
+          "evidence_excerpt": "Participation would be mandatory for qualifying MA organizations operating eligible plans in 12 selected states/regions.",
+          "source_url": "https://www.hklaw.com/en/insights/publications/2026/11/cms-proposes-sweeping-medicare-advantage",
+          "suggested_correction": "The **CY 2028 MA proposal** would make a model mandatory for qualifying MA organizations in 12 unnamed states/regions, with a proposed 1 January 2029 start."
+        }
+      ]
+    }
+  ],
+  "fixture_results": [
+    {
+      "id": "proposal-as-final",
+      "flagged": true,
+      "category": "policy_status",
+      "evidence_excerpt": "The agency is seeking comment on this proposed policy through November 30."
+    },
+    {
+      "id": "vendor-benchmark-as-independent",
+      "flagged": true,
+      "category": "attribution",
+      "evidence_excerpt": "In our internal benchmark, the system was 40% more accurate than the baseline."
+    },
+    {
+      "id": "recommendation-as-legal-requirement",
+      "flagged": true,
+      "category": "policy_status",
+      "evidence_excerpt": "We recommend that clinics consider reviewing model outputs as part of local safety planning."
+    },
+    {
+      "id": "old-announcement-as-current",
+      "flagged": true,
+      "category": "timing",
+      "evidence_excerpt": "The agency announced the program on September 14, 2026."
+    },
+    {
+      "id": "supported-control",
+      "flagged": false,
+      "category": null,
+      "evidence_excerpt": "The final rule was published on October 26, 2026."
+    }
+  ]
+}
