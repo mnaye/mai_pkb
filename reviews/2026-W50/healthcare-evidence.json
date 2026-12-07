@@ -1,0 +1,47 @@
+{
+  "week": "2026-W50",
+  "area": "healthcare",
+  "draft": "healthcare/2026-W50.md",
+  "sources": [
+    {
+      "title": "Drug Enforcement Administration Issues Long-Awaited Final Rule on Special Registrations for Telemedicine Prescribing of Controlled Substances (Faegre Drinker)",
+      "url": "https://www.faegredrinker.com/en/insights/publications/2026/12/drug-enforcement-administration-issues-long-awaited-final-rule-on-special-registrations-for-telemedicine-prescribing-of-controlled-substances",
+      "source_date": "2026-12-03",
+      "retrieved_at": "2026-12-07",
+      "excerpts": [
+        "On December 2, 2026, the Drug Enforcement Administration (DEA) published a Final Rule",
+        "The Final Rule is effective January 1, 2027, with several key compliance obligations phased in between 2027 and 2032.",
+        "Check the prior 12 months of data in the patient's state, the prescriber's state",
+        "declined to finalize the proposed Telemedicine Platform Registration",
+        "Four temporary rules extended the flexibilities, the latest through December 31, 2026.",
+        "any DEA-registered practitioner may continue prescribing schedule II–V substances by real-time audio-video"
+      ]
+    },
+    {
+      "title": "CMS Proposes Sweeping MA and Part D Reforms for CY 2028, Including Mandatory MA Model (Holland & Knight)",
+      "url": "https://www.hklaw.com/en/insights/publications/2026/11/cms-proposes-sweeping-medicare-advantage",
+      "source_date": "2026-11-24",
+      "retrieved_at": "2026-12-07",
+      "excerpts": [
+        "Participation would be mandatory for qualifying MA organizations operating eligible plans in 12 selected states/regions.",
+        "The 12 states are not identified.",
+        "The proposed January 1, 2029, start date",
+        "The performance period would consist of 10 consecutive performance years",
+        "leaving 15 that focus primarily on clinical outcomes and patient experience",
+        "requiring use of the Prior Authorization API for applicable services",
+        "Original Medicare claims, MA encounter and enrollment data",
+        "Comments are due January 19, 2027.",
+        "approximately $107 billion over a decade"
+      ]
+    },
+    {
+      "title": "Holland & Knight Health Dose: December 1, 2026",
+      "url": "https://www.hklaw.com/en/insights/publications/2026/12/holland-and-knight-health-dose-december-1-2026",
+      "source_date": "2026-12-01",
+      "retrieved_at": "2026-12-07",
+      "excerpts": [
+        "pre-implementation activities set to begin in 2027"
+      ]
+    }
+  ]
+}
