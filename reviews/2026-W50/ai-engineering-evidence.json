@@ -1,0 +1,24 @@
+{
+  "week": "2026-W50",
+  "area": "ai-engineering",
+  "draft": "ai-engineering/2026-W50.md",
+  "sources": [
+    {
+      "title": "Introducing MedGemma 2, our most capable open model for health AI developers (Google Research)",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "source_date": "2026-12-03",
+      "retrieved_at": "2026-12-07",
+      "excerpts": [
+        "native medical tool calling and grounding capabilities",
+        "MedGemma 2 can generate SQL and",
+        "MedGemma 2 can write Python code that developers can run in a sandbox and validate before deployment.",
+        "runs on a single 24 GB GPU",
+        "At 4-bit precision, it runs faster with lower compute overhead on mobile devices.",
+        "intended to be used as a starting point",
+        "not intended to directly inform clinical diagnosis, patient management decisions, treatment recommendations",
+        "not intended to be used without appropriate validation",
+        "Please refer to terms of use and prohibited use policy for more details."
+      ]
+    }
+  ]
+}
