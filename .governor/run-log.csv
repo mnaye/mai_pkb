@@ -15,3 +15,4 @@ date,run_id,week,areas,model,conclusion,turns,cost_usd,duration_s,denials,note
 2026-11-16,43934396695,2026-W47,ai-engineering+healthcare,claude-opus-5-5,success,18,0.788426,158,0,ok
 2026-11-23,45261490288,2026-W48,ai-engineering+healthcare,claude-opus-5-5,success,16,0.671383,118,0,ok
 2026-11-30,46519654724,2026-W49,ai-engineering+healthcare,claude-opus-5-5,success,18,0.655544,122,0,ok
+2026-12-07,47931263808,2026-W50,ai-engineering+healthcare,claude-opus-5-5,success,18,1.053841,216,0,ok
